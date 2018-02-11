@@ -14,3 +14,4 @@ After opening the program, click on the check box at the top of the IDE window t
 Some useful links about Arduino/NeoPixels:
 * https://create.arduino.cc/projecthub/glowascii/neopixel-leds-arduino-basics-126d1a
 * https://create.arduino.cc/projecthub/zanycadencedev/getting-started-with-arduino-and-neopixels-013360
+* http://arduinobasics.blogspot.com/2015/07/neopixel-playground.html
