@@ -16,5 +16,6 @@ Some useful links about Arduino/NeoPixels:
 * https://create.arduino.cc/projecthub/zanycadencedev/getting-started-with-arduino-and-neopixels-013360
 * http://arduinobasics.blogspot.com/2015/07/neopixel-playground.html
 * https://learn.adafruit.com/adafruit-neopixel-uberguide/the-magic-of-neopixels
+* Arduino tutorials: https://www.arduino.cc/en/Tutorial/HomePage
 * Arduino reference: https://www.arduino.cc/reference/en/
 * FastLED reference: http://fastled.io/docs/3.1/index.html
