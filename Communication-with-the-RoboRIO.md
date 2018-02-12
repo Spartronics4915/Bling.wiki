@@ -10,6 +10,16 @@ The technique is to set a special Digital I/O (DIO) pin on the RobotRIO as an ou
 
 This is the easiest way to establish communications between the RoboRIO and the Arduino, but is also the most limited, as it only sends one bit of information (true or false). Multiple DIO pins could be connected to increase the number of "messages", but for anything more than a few "modes" this would become difficult to build and maintain.
 
+## USB messaging from RoboRIO to Arduino
+
+When the Arduino is plugged in to the RoboRIO, it should present a "virtual" serial port to the RoboRIO software, so that it can send multi-byte messages to the Arduino. This is the same interface that your desktop computer uses to program the Arduino in the first place.
+
+Since the RoboRIO environment is different than a desktop computer, this solution may not work the same as it does on a desktop. It looks like there are APIs to use the USB device as a "serial port". The good thing about USB is that it will provide power to run the Arduino, in addition to communications.
+
+Links to useful information:
+* http://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/SerialPort.Port.html
+* http://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/SerialPort.html
+
 ## I2C messaging from RoboRIO to Arduino
 
 I2C is a serial message bus, which allows bytes of data to be sent in both directions. It uses two signal wires (a clock and a data signal), and requires a common ground connection between the devices. The RoboRIO controls the communications, and sends messages to the Arduino. Likewise, the RoboRIO can ask for responses (which could be useful if the Arduino has any sensors attached to it).
