@@ -14,11 +14,12 @@ This is the easiest way to establish communications between the RoboRIO and the 
 
 When the Arduino is plugged in to the RoboRIO, it should present a "virtual" serial port to the RoboRIO software, so that it can send multi-byte messages to the Arduino. This is the same interface that your desktop computer uses to program the Arduino in the first place.
 
-Since the RoboRIO environment is different than a desktop computer, this solution may not work the same as it does on a desktop. It looks like there are APIs to use the USB device as a "serial port". The good thing about USB is that it will provide power to run the Arduino, in addition to communications.
+Since the RoboRIO environment is different than a desktop computer, this solution may not work the same as it does on a desktop. It looks like there are APIs to use the USB device as a "serial port". The good thing about USB is that it will provide power to run the Arduino, in addition to communications. This is a very promising interface method.
 
 Links to useful information:
 * http://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/SerialPort.Port.html
 * http://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/SerialPort.html
+* https://github.com/frc-88/2018-TestBot/blob/ab950bf32213690010f2e0aee4f2646cd015f2a4/src/org/usfirst/frc/team88/robot/subsystems/Lights.java
 
 ## I2C messaging from RoboRIO to Arduino
 
